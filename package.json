@@ -1,6 +1,6 @@
 {
   "name": "@liorandb/driver",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "type": "commonjs",
@@ -11,12 +11,13 @@
     }
   },
   "scripts": {
-    "dev": "ts-node-dev --respawn src/index.ts",
-    "build": "tsc"
+    "dev": "node init && ts-node-dev --respawn src/index.ts",
+    "build": "node init && tsc"
   },
   "dependencies": {
     "@types/axios": "^0.9.36",
-    "axios": "^1.13.2"
+    "axios": "^1.13.2",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/node": "^25.0.0",
