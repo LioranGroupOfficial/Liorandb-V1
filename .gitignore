@@ -23,7 +23,6 @@ config.json
 prompt.txt
 prompt_new.txt
 build_prompt.py
-.vscode
 build
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
@@ -86,8 +85,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
-.env.*
 !.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -182,3 +179,4 @@ installer.iss
 bench
 docker
 log-soak.txt
+config.bat
