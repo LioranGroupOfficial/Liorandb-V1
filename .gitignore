@@ -84,8 +84,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
-.env.*
 !.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -128,7 +126,6 @@ dist
 # Serverless directories
 .serverless/
 
-.vscode
 
 # FuseBox cache
 .fusebox/
@@ -175,3 +172,4 @@ log-soak.txt
 docker
 docusaurus.config.js
 sidebars.js
+config.bat
