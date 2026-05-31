@@ -11,10 +11,10 @@
     "ldb-serve": "dist/server.js"
   },
   "scripts": {
-    "dev": "nodemon --watch src --ext ts --exec \"node --loader ts-node/esm src/server.ts\"",
-    "build": "tsc",
-    "build:exe": "node build-exe.js",
-    "start": "node dist/server.js",
+    "dev": "node init && nodemon --watch src --ext ts --exec \"node --loader ts-node/esm src/server.ts\"",
+    "build": "node init && tsc",
+    "build:exe": "node init && node build-exe.js",
+    "start": "node init && node dist/server.js",
     "cli": "node --loader ts-node/esm src/cli/index.ts",
     "users": "node --loader ts-node/esm src/cli/users.ts"
   },
